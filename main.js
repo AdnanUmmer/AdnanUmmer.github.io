@@ -240,7 +240,7 @@
     experience: "Nov 2025 – now: Full Stack Developer, Advoxy IT Solutions (remote).\nMay – Jun 2024: Web Development Intern, Advoxy IT Solutions.",
     education: "B.Sc. Computer Applications, Sacred Heart College, Thevara (2022 – 2025).\nPython Full Stack Development, Zoople Technologies (certified, 2025).",
     languages: "English · Arabic · Hindi · Malayalam · Tamil",
-    contact: 'LinkedIn: <a href="https://www.linkedin.com/in/adnan-ummer" target="_blank" rel="noopener">linkedin.com/in/adnan-ummer</a>\nGitHub: <a href="https://github.com/AdnanUmmer" target="_blank" rel="noopener">github.com/AdnanUmmer</a>',
+    contact: 'Phone: <a href="tel:+971507708329">+971 50 770 8329</a>\nLinkedIn: <a href="https://www.linkedin.com/in/adnan-ummer" target="_blank" rel="noopener">linkedin.com/in/adnan-ummer</a>\nGitHub: <a href="https://github.com/AdnanUmmer" target="_blank" rel="noopener">github.com/AdnanUmmer</a>',
     hire: "Great choice. I'm in Dubai and available immediately. Type 'contact' to reach me.",
     sudo: "Nice try. Permission granted only after an interview.",
     ls: "about  skills  projects  experience  education  languages  contact  hire",

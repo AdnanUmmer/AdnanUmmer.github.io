@@ -82,7 +82,7 @@ code { font-family: var(--mono); color: var(--red); }
   transition: background .3s, backdrop-filter .3s, padding .3s;
 }
 .nav.scrolled { background: rgba(10, 10, 10, .72); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); padding-top: .7rem; padding-bottom: .7rem; }
-.logo { font-weight: 700; font-size: 1.5rem; text-decoration: none; letter-spacing: -.02em; }
+.logo { font-weight: 700; font-size: 1.35rem; white-space: nowrap; text-decoration: none; letter-spacing: -.02em; }
 .logo span { color: var(--red); }
 .nav ul { list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0; }
 .nav ul a { text-decoration: none; color: var(--muted); font-size: .95rem; position: relative; transition: color .2s; }
@@ -279,6 +279,8 @@ details[open] summary::before { content: "− "; }
   .about-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 620px) {
+  .logo { font-size: 1.1rem; }
+  .contact .btn-xl { width: 100%; justify-content: center; }
   .numbers { grid-template-columns: repeat(2, 1fr); }
   .grid, .bento { grid-template-columns: 1fr; }
   .card.feature, .b-wide { grid-column: span 1; }
