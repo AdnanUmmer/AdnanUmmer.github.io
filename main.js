@@ -180,7 +180,7 @@
     if (reduce) { el.textContent = end + suf; return; }
     const t0 = performance.now(), dur = 1400;
     (function step(t) {
-      const p = Math.min(1, (t - t0) / dur);
+      const p = Math.min(1, Math.max(0, (t - t0) / dur));
       el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf;
       if (p < 1) requestAnimationFrame(step);
     })(t0);
