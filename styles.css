@@ -79,10 +79,24 @@ code { font-family: var(--mono); color: var(--red); }
   position: fixed; top: 0; left: 0; right: 0; z-index: 50;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding: 1rem var(--pad);
-  transition: background .3s, backdrop-filter .3s, padding .3s;
+  border: 1px solid transparent; border-radius: 0;
+  transition: top .45s cubic-bezier(.2,.8,.2,1), left .45s cubic-bezier(.2,.8,.2,1), right .45s cubic-bezier(.2,.8,.2,1),
+    padding .45s, border-radius .45s, background .3s, border-color .3s, box-shadow .3s, backdrop-filter .3s;
 }
-.nav.scrolled { background: rgba(10, 10, 10, .72); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); padding-top: .7rem; padding-bottom: .7rem; }
-.logo { font-weight: 700; font-size: 1.35rem; white-space: nowrap; text-decoration: none; letter-spacing: -.02em; }
+/* Floating notch bar once you scroll */
+.nav.scrolled {
+  top: .75rem;
+  left: max(.75rem, calc(50% - 470px)); right: max(.75rem, calc(50% - 470px));
+  padding: .55rem .55rem .55rem 1.4rem;
+  border-radius: 999px;
+  background: rgba(14, 14, 14, .78);
+  backdrop-filter: blur(16px) saturate(140%); -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border-color: rgba(239, 68, 68, .28);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .03) inset, 0 0 28px rgba(239, 68, 68, .12);
+}
+.nav.scrolled .logo { font-size: 1.15rem; }
+.nav.scrolled ul { gap: 1.5rem; }
+.logo { font-weight: 700; font-size: 1.35rem; white-space: nowrap; text-decoration: none; letter-spacing: -.02em; transition: font-size .45s; }
 .logo span { color: var(--red); }
 .nav ul { list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0; }
 .nav ul a { text-decoration: none; color: var(--muted); font-size: .95rem; position: relative; transition: color .2s; }
@@ -279,7 +293,8 @@ details[open] summary::before { content: "− "; }
   .about-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 620px) {
-  .logo { font-size: 1.1rem; }
+  .logo, .nav.scrolled .logo { font-size: 1.05rem; }
+  .nav.scrolled { padding-left: 1.1rem; }
   .contact .btn-xl { width: 100%; justify-content: center; }
   .numbers { grid-template-columns: repeat(2, 1fr); }
   .grid, .bento { grid-template-columns: 1fr; }
