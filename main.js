@@ -235,10 +235,10 @@
   const cmds = {
     help: "Commands: about · skills · projects · experience · education · languages · contact · hire · clear",
     about: "Full stack developer in Dubai. I build marketplaces, e-commerce stores and CMS platforms, from the first client brief to production support.",
-    skills: "Python, Django, DRF, FastAPI, Celery · React, Next.js, Tailwind, HTMX, GSAP · PostgreSQL, PostGIS, MongoDB, Redis · Docker, GitHub Actions, Nginx, AWS, Azure · Stripe, Razorpay, Mapbox",
+    skills: "Python, Django, DRF, FastAPI, Celery · React, Next.js, Tailwind, HTMX, GSAP · PostgreSQL, PostGIS, MongoDB, Redis · Docker, GitHub Actions, Nginx, AWS, Azure · Stripe, Razorpay, Google Maps, Mapbox",
     projects: "Real estate marketplace (250+ tests) · MindCare therapy platform (300+ tests) · beauty marketplace · fragrance e-commerce (39 endpoints) · beverage site · 6-language corporate site · lighting catalogue · B2B wholesale · fintech site · MyHelper Android app. Scroll up to #work for details.",
-    experience: "Nov 2025 – now: Full Stack Developer, Advoxy IT Solutions (remote).\nMay – Jun 2024: Web Development Intern, Advoxy IT Solutions.",
-    education: "B.Sc. Computer Applications, Sacred Heart College, Thevara (2022 – 2025).\nPython Full Stack Development, Zoople Technologies (certified, 2025).",
+    experience: "Nov 2025 – now: Full Stack Developer, Advoxy IT Solutions, Dubai.\nJul 2024 – Oct 2025: Junior Web Developer (Part-time), Advoxy IT Solutions.\nMay – Jun 2024: Web Development Intern, Advoxy IT Solutions (remote).",
+    education: "B.Sc. Computer Applications, Sacred Heart College, Thevara (2022 – 2025).\nPython Full Stack Development, Zoople Technologies (certified, Aug – Nov 2025).",
     languages: "English · Arabic · Hindi · Malayalam · Tamil",
     contact: 'WhatsApp: <a href="https://wa.me/971507708329" target="_blank" rel="noopener">wa.me/971507708329</a>\nPhone: <a href="tel:+971507708329">+971 50 770 8329</a>\nLinkedIn: <a href="https://www.linkedin.com/in/adnan-ummer" target="_blank" rel="noopener">linkedin.com/in/adnan-ummer</a>\nGitHub: <a href="https://github.com/AdnanUmmer" target="_blank" rel="noopener">github.com/AdnanUmmer</a>',
     hire: "Great choice. I'm in Dubai and available immediately. Type 'contact' to reach me.",
